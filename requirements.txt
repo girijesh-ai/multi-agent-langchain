@@ -1,0 +1,11 @@
+langchain>=0.1.0
+langchain-openai>=0.0.5
+langchain-anthropic>=0.1.0
+langgraph>=0.0.20
+python-dotenv>=1.0.0
+typing-extensions>=4.5.0
+
+# Optional: For running Jupyter notebooks
+jupyter>=1.0.0
+nbconvert>=7.0.0
+ipykernel>=6.0.0
